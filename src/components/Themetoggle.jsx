@@ -28,7 +28,8 @@ export const ThemeToggle = () => {
             }
        }
 
-       return<button onClick={ToggleTheme} className={cn("fixed max-sm:mx-auto top-4 left-5 z-50 p-3 rounded-full transition-colors duration-300", "focus-outlin:hidden")}>{
+       return<button onClick={ToggleTheme} className={cn("fixed top-4 left-5 z-50 p-3 rounded-full transition-colors duration-300 focus:outline-none",
+      "max-sm:left-1/2 max-sm:transform max-sm:-translate-x-1/2", "focus-outlin:hidden")}>{
         isDarkMode? <Sun className="h-4 w-4 text-yellow-300"/> : <Moon className="h-4 w-4 text-blue-900"/>}
             </button>
 }
